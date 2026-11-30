@@ -1,0 +1,405 @@
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: #111111;
+    background-color: #FFFFFF;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    min-height: 64px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #F9F9F9;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    color: #555555;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #000000;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-actions a {
+    color: #111111;
+    font-size: 14px;
+}
+
+.nav-actions a:hover {
+    color: #888888;
+}
+
+/* HERO SECTION */
+
+.about-hero {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 48px 5%;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.hero-content h1 {
+    max-width: 350px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.12;
+    margin: 0 0 16px;
+}
+
+.hero-content p {
+    max-width: 360px;
+    font-size: 12px;
+    line-height: 1.7;
+    color: #666666;
+    margin: 0;
+}
+
+.hero-image {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* STATISTICS */
+
+.about-stats {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 20px 5%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid #EEEEEE;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.stat-item h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+.stat-item p {
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    color: #777777;
+    margin: 0;
+}
+
+/* COMMON SECTION TITLE */
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 20px;
+}
+
+/* NARRATIVE SECTION */
+
+.narrative-section {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 40px 5%;
+}
+
+.narrative-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 20px;
+}
+
+.narrative-card {
+    min-height: 190px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #F3F3F3;
+}
+
+.mission-card {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.mission-card i {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.narrative-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 0 8px;
+}
+
+.narrative-card p {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #555555;
+    margin: 0;
+}
+
+/* VISION CARD */
+
+.vision-card {
+    position: relative;
+}
+
+.vision-card img {
+    width: 100%;
+    height: 100%;
+    min-height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.vision-content {
+    position: absolute;
+    left: 24px;
+    bottom: 20px;
+    max-width: 280px;
+    color: #FFFFFF;
+}
+
+.vision-content p {
+    color: #FFFFFF;
+}
+
+/* TEAM SECTION */
+
+.team-section {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 5% 48px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.team-card {
+    min-width: 0;
+}
+
+.team-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 7px;
+    display: block;
+    background: #F1F1F1;
+    transition: transform 0.3s ease;
+}
+
+.team-card img:hover {
+    transform: translateY(-4px);
+}
+
+.team-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 10px 0 4px;
+}
+
+.team-card p {
+    font-size: 8px;
+    letter-spacing: 0.5px;
+    color: #777777;
+    margin: 0;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #FFFFFF;
+    border-top: 1px solid #EEEEEE;
+    padding: 32px 5% 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.footer-brand h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 12px;
+}
+
+.footer-brand p {
+    font-size: 10px;
+    color: #777777;
+    line-height: 1.6;
+    max-width: 230px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.footer-column h3 {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin: 0 0 5px;
+}
+
+.footer-column a {
+    font-size: 10px;
+    color: #666666;
+}
+
+.footer-column a:hover {
+    color: #000000;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    grid-column: 1 / -1;
+    border-top: 1px solid #EEEEEE;
+    padding-top: 14px;
+}
+
+.footer-bottom p {
+    font-size: 9px;
+    color: #888888;
+    margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 16px 5%;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .about-hero {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+
+    .narrative-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-card img {
+        height: 240px;
+    }
+
+    .footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .hero-image {
+        height: 200px;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-card img {
+        height: 320px;
+    }
+}

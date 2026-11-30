@@ -1,0 +1,448 @@
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: #111111;
+    background-color: #FFFFFF;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    min-height: 64px;
+    padding: 0 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #F9F9F9;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    color: #555555;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #000000;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-actions a {
+    color: #111111;
+    font-size: 14px;
+}
+
+.nav-actions a:hover {
+    color: #888888;
+}
+
+
+/* CONTACT PAGE */
+
+.contact-page {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 48px 5%;
+}
+
+
+/* PAGE INTRO */
+
+.contact-intro {
+    margin-bottom: 40px;
+}
+
+.contact-intro h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+.contact-intro p {
+    max-width: 480px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #777777;
+    margin: 0;
+}
+
+
+/* TWO COLUMN LAYOUT */
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.contact-left,
+.contact-right {
+    min-width: 0;
+}
+
+
+/* CONTACT DETAILS CARD */
+
+.contact-details {
+    background-color: #FFFFFF;
+    border: 1px solid #EEEEEE;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+.contact-details h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 22px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.detail-item:last-child {
+    margin-bottom: 0;
+}
+
+.detail-item > i {
+    font-size: 15px;
+    color: #555555;
+    margin-top: 2px;
+}
+
+.detail-item h3 {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin: 0 0 5px;
+}
+
+.detail-item p {
+    font-size: 10px;
+    line-height: 1.6;
+    color: #444444;
+    margin: 0;
+}
+
+
+/* FAQ SECTION */
+
+.faq-section h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 14px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+    font-size: 11px;
+    font-weight: 500;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "\F282";
+    font-family: "bootstrap-icons";
+    font-size: 11px;
+    transition: transform 0.2s ease;
+}
+
+.faq-item[open] summary::after {
+    transform: rotate(180deg);
+}
+
+.faq-item p {
+    font-size: 10px;
+    line-height: 1.6;
+    color: #777777;
+    margin: 0;
+    padding: 0 0 12px;
+}
+
+
+/* CONTACT FORM CARD */
+
+.contact-form-card {
+    background-color: #FFFFFF;
+    border: 1px solid #EEEEEE;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.form-group label {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #E5E5E5;
+    border-radius: 5px;
+    background-color: #FAFAFA;
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    outline: none;
+}
+
+.form-group input,
+.form-group select {
+    height: 38px;
+}
+
+.form-group textarea {
+    min-height: 105px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #777777;
+    background-color: #FFFFFF;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #999999;
+}
+
+
+/* SEND MESSAGE BUTTON */
+
+.send-message {
+    width: 100%;
+    height: 38px;
+    border: none;
+    border-radius: 5px;
+    background-color: #000000;
+    color: #FFFFFF;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+}
+
+.send-message:hover {
+    background-color: #333333;
+}
+
+
+/* MAP */
+
+.contact-map {
+    width: 100%;
+    height: 220px;
+    margin-top: 24px;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #EEEEEE;
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background-color: #FFFFFF;
+    border-top: 1px solid #EEEEEE;
+    padding: 32px 5% 20px;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.footer-brand h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 12px;
+}
+
+.footer-brand p {
+    font-size: 10px;
+    color: #777777;
+    line-height: 1.6;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.footer-column h3 {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin: 0 0 5px;
+}
+
+.footer-column a {
+    font-size: 10px;
+    color: #666666;
+}
+
+.footer-column a:hover {
+    color: #000000;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid #EEEEEE;
+    margin-top: 28px;
+    padding-top: 14px;
+    text-align: right;
+}
+
+.footer-bottom p {
+    font-size: 9px;
+    color: #888888;
+    margin: 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 16px 5%;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .contact-page {
+        padding: 32px 16px;
+    }
+
+    .contact-intro h1 {
+        font-size: 27px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr 1fr;
+    }
+}

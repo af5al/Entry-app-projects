@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="catalog.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+</head>
+<body class = "catalog-page">
+    <header >
+        <nav class="navbar">
+
+    <!-- Logo -->
+    <a href="#" class="logo">ShopNest</a>
+
+    <!-- Navigation Links -->
+    <ul class="nav-links">
+        <li><a href="#">Men</a></li>
+        <li><a href="#">Women</a></li>
+        <li><a href="#">Accessories</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <!-- Navigation Icons -->
+    <div class="nav-actions">
+
+        <div class = "search-box">
+            <i class="bi bi-search"></i>
+            <input type ="text" placeholder = "Search products...">
+        </div>
+            <a href="#" aria-label="Wishlist">
+                <i class="bi bi-heart"></i>
+            </a>
+             <a href="#" aria-label="Shopping cart">
+                <i class="bi bi-bag"></i>
+            </a>
+
+    </div>
+
+</nav>
+<main class="cart-page">
+
+    <h2 class="cart-title">Your Cart</h2>
+
+    <div class="cart-layout">
+
+        <!-- LEFT: CART ITEMS -->
+        <section class="cart-items">
+
+            <div class="cart-item">
+                <img src="images/black-blazer.png" alt="Tailored Black Blazer">
+
+                <div class="cart-product-info">
+                    <h3>Tailored Black Blazer</h3>
+                    <p>Size: M | Color: Onyx</p>
+
+                    <div class="quantity-control">
+                        <button>-</button>
+                        <span>1</span>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <div class="cart-price">
+                    <span class="old-price">$350.00</span>
+                    <span>$280.00</span>
+                </div>
+
+                <button class="remove-btn">
+                    <i class="bi bi-trash"></i> REMOVE
+                </button>
+            </div>
+
+            <div class="cart-item">
+                <img src="images/white-sneakers.png" alt="Minimalist Leather Sneaker">
+
+                <div class="cart-product-info">
+                    <h3>Minimalist Leather Sneaker</h3>
+                    <p>Size: 42 | Color: Pure White</p>
+
+                    <div class="quantity-control">
+                        <button>-</button>
+                        <span>1</span>
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <div class="cart-price">
+                    <span class="old-price">$150.00</span>
+                    <span>$120.00</span>
+                </div>
+
+                <button class="remove-btn">
+                    <i class="bi bi-trash"></i> REMOVE
+                </button>
+            </div>
+
+        </section>
+
+        <!-- RIGHT: ORDER SUMMARY -->
+        <aside class="order-summary">
+
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+                <span>Subtotal (2 items)</span>
+                <span>$635.00</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Estimated Tax</span>
+                <span>$46.50</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Shipping</span>
+                <strong>Complimentary</strong>
+            </div>
+
+            <div class="discount-row">
+                <span>Discount Applied (WELCOME10)</span>
+                <span>-$63.50</span>
+            </div>
+
+            <div class="summary-total">
+                <span>Total</span>
+                <span>$618.00</span>
+            </div>
+
+            <div class="promo-code">
+                <input type="text" placeholder="Promo Code">
+                <button>APPLY</button>
+            </div>
+
+            <button class="checkout-btn">
+                PROCEED TO CHECKOUT →
+            </button>
+
+            <p class="secure-text">
+                Secure checkout powered by Stripe.
+            </p>
+
+        </aside>
+
+    </div>
+
+</main>
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <h2>ShopNest</h2>
+      <p>High-fashion utility for the modern era.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#">Sustainability</a>
+      <a href="#">Size Guide</a>
+      <a href="#">Shipping & Returns</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">FAQ</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2024 ShopNest. All rights reserved. High-fashion utility for the modern era.</p>
+  </div>
+</footer>
+</body>
+</html>

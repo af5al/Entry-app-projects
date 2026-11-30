@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | ShopNest</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="register.css">
+</head>
+
+<body>
+
+    <main class="register-page">
+
+        <div class="register-card">
+
+            <!-- BRAND -->
+            <div class="register-heading">
+                <a href="index.html" class="register-logo">ShopNest</a>
+                <p>Create your account.</p>
+            </div>
+
+
+            <!-- REGISTRATION FORM -->
+            <form class="register-form">
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Jane Doe"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="jane@example.com"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="+1 (555) 000-0000"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="••••••••"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="••••••••"
+                        minlength="8"
+                        required
+                    >
+                </div>
+
+
+                <button type="submit" class="register-btn">
+                    Register <i class="bi bi-arrow-right"></i>
+                </button>
+
+            </form>
+
+
+            <!-- LOGIN LINK -->
+            <p class="login-link">
+                Already have an account?
+                <a href="login.html">Log In</a>
+            </p>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

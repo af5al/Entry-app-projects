@@ -1,0 +1,153 @@
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #F8F8F8;
+    color: #111111;
+}
+
+/* REGISTER PAGE */
+
+.register-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 16px;
+}
+
+/* REGISTER CARD */
+
+.register-card {
+    width: 100%;
+    max-width: 360px;
+    padding: 24px 32px;
+    background-color: #FFFFFF;
+    border: 1px solid #EEEEEE;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* HEADING */
+
+.register-heading {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.register-logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #000000;
+    text-decoration: none;
+}
+
+.register-heading p {
+    font-size: 11px;
+    color: #888888;
+    margin: 5px 0 0;
+}
+
+/* FORM */
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group label {
+    font-size: 10px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.form-group input {
+    width: 100%;
+    height: 36px;
+    padding: 0 10px;
+    border: 1px solid #E2DDDD;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    outline: none;
+}
+
+.form-group input::placeholder {
+    color: #999999;
+}
+
+.form-group input:focus {
+    border-color: #777777;
+}
+
+/* REGISTER BUTTON */
+
+.register-btn {
+    width: 100%;
+    height: 38px;
+    margin-top: 2px;
+    border: none;
+    border-radius: 6px;
+    background-color: #000000;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.register-btn i {
+    margin-left: 5px;
+}
+
+.register-btn:hover {
+    background-color: #333333;
+}
+
+/* LOGIN LINK */
+
+.login-link {
+    text-align: center;
+    font-size: 10px;
+    color: #777777;
+    margin: 18px 0 0;
+}
+
+.login-link a {
+    color: #111111;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE */
+
+@media (max-width: 400px) {
+
+    .register-card {
+        padding: 24px 20px;
+    }
+
+    .register-logo {
+        font-size: 25px;
+    }
+}

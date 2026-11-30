@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | ShopNest</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">ShopNest</a>
+
+        <nav class="nav-links">
+            <a href="#">Men</a>
+            <a href="#">Women</a>
+            <a href="productcatalog.html">Accessories</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="#" aria-label="Wishlist">
+                <i class="bi bi-heart"></i>
+            </a>
+
+            <a href="#" aria-label="Shopping bag">
+                <i class="bi bi-bag"></i>
+            </a>
+
+            <a href="#" aria-label="Account">
+                <i class="bi bi-person"></i>
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="contact-page">
+
+        <!-- PAGE INTRO -->
+        <section class="contact-intro">
+
+            <h1>Get in Touch</h1>
+
+            <p>
+                We are here to assist you with styling advice, order inquiries,
+                or any other questions. Reach out to our dedicated concierge team.
+            </p>
+
+        </section>
+
+
+        <!-- CONTACT GRID -->
+        <section class="contact-layout">
+
+
+            <!-- LEFT COLUMN -->
+            <div class="contact-left">
+
+                <!-- CONTACT DETAILS -->
+                <div class="contact-details">
+
+                    <h2>Concierge Details</h2>
+
+                    <div class="detail-item">
+
+                        <i class="bi bi-telephone"></i>
+
+                        <div>
+                            <h3>PHONE</h3>
+                            <p>+1 (800) 555-0190</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <i class="bi bi-envelope"></i>
+
+                        <div>
+                            <h3>EMAIL</h3>
+                            <p>concierge@shopnest.com</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <i class="bi bi-geo-alt"></i>
+
+                        <div>
+                            <h3>FLAGSHIP STUDIO</h3>
+                            <p>
+                                100 High Street, Suite 400<br>
+                                New York, NY 10001
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <i class="bi bi-clock"></i>
+
+                        <div>
+                            <h3>OPENING HOURS</h3>
+                            <p>
+                                Mon - Fri: 10:00 AM - 7:00 PM<br>
+                                Sat - Sun: Closed
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ -->
+                <div class="faq-section">
+
+                    <h2>Frequently Asked Questions</h2>
+
+                    <details class="faq-item">
+
+                        <summary>What is your return policy?</summary>
+
+                        <p>
+                            We accept returns on eligible items within
+                            30 days of delivery. Items must be unused
+                            and in their original condition.
+                        </p>
+
+                    </details>
+
+
+                    <details class="faq-item">
+
+                        <summary>Do you ship internationally?</summary>
+
+                        <p>
+                            Yes, we offer international shipping to
+                            selected countries. Shipping charges and
+                            delivery times vary by destination.
+                        </p>
+
+                    </details>
+
+
+                    <details class="faq-item">
+
+                        <summary>How can I track my order?</summary>
+
+                        <p>
+                            Once your order is shipped, you will receive
+                            a tracking link through your registered email.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- RIGHT COLUMN -->
+            <div class="contact-right">
+
+                <!-- CONTACT FORM -->
+                <div class="contact-form-card">
+
+                    <form class="contact-form">
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="fullName">FULL NAME</label>
+
+                                <input
+                                    type="text"
+                                    id="fullName"
+                                    placeholder="Jane Doe"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="email">EMAIL ADDRESS</label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    placeholder="jane@example.com"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="subject">SUBJECT</label>
+
+                            <select id="subject" required>
+
+                                <option value="">Select a subject</option>
+                                <option>Order Inquiry</option>
+                                <option>Shipping Information</option>
+                                <option>Returns and Refunds</option>
+                                <option>Product Information</option>
+                                <option>Other</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="message">MESSAGE</label>
+
+                            <textarea
+                                id="message"
+                                placeholder="How can we help you?"
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <button type="submit" class="send-message">
+                            SEND MESSAGE
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- MAP -->
+                <div class="contact-map">
+
+                    <iframe
+                        src="https://www.google.com/maps?q=100%20High%20Street%2C%20New%20York%2C%20NY%2010001&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="ShopNest location map">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+                <h2>ShopNest</h2>
+
+                <p>
+                    High-fashion utility for the modern era.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>COMPANY</h3>
+                <a href="#">Sustainability</a>
+                <a href="about.html">About Us</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>SUPPORT</h3>
+                <a href="#">Size Guide</a>
+                <a href="#">Shipping & Returns</a>
+                <a href="#">FAQ</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>LEGAL</h3>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 ShopNest. All rights reserved.
+                High-fashion utility for the modern era.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
