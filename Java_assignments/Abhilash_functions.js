@@ -1,5 +1,3 @@
-</> Javascript
-
 function calculateArea(width, height) {
     return width * height;
 }
